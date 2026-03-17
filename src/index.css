@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 80px 0;
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: #2d6a4f;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Couleurs agricoles */
+:root {
+  --primary-green: #2d6a4f;
+  --secondary-green: #40916c;
+  --light-green: #d8f3dc;
+  --earth-brown: #7b4b3a;
+  --wheat: #f5ebe0;
+}
+
+/* Styles pour les sections */
+section {
+  scroll-margin-top: 70px; /* Pour éviter que la navbar cache le titre */
+}
+
+/* Animations simples */
+a, button {
+  transition: all 0.3s ease;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  h2 {
+    font-size: 2rem;
+  }
+  
+  section {
+    padding: 60px 0;
+  }
+}
+
+/* Style pour les cartes produits */
+.product-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Style pour les boutons WhatsApp */
+.whatsapp-button {
+  background-color: #25D366;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.whatsapp-button:hover {
+  background-color: #128C7E;
+  transform: scale(1.05);
+}
